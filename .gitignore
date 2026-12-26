@@ -1,0 +1,23 @@
+# arsip dan laporan
+*.zip
+*.7z
+*.rar
+*.docx
+*.pdf
+# screenshot mentah, soal, chat
+raw/
+private/
+# kredensial
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*token*
+# export, backup, dan data mentah perangkat
+*.backup
+*.rsc
+*.log
+*.pcap
+*.pcapng
+nfcapd.*
