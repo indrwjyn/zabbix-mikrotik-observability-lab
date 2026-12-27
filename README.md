@@ -43,7 +43,7 @@ bash scripts/verify-snmp.sh
 ## Keterbatasan
 
 - Jam antar VM tidak sinkron, sehingga timestamp antar screenshot bisa berbeda.
-- `snmpset`, MIB browser, Wireshark, dan grafik trafik keluar belum diuji.
+- `snmpset`, MIB browser, dan Wireshark belum diuji.
 - Konfigurasi ini untuk lab. SHA-1 dan SNMPv2c tidak disarankan untuk produksi.
 
 ## Galeri Bukti
@@ -147,6 +147,10 @@ bash scripts/verify-snmp.sh
 **Bits received vlan10-corp**
 
 ![Bits received vlan10-corp](docs/evidence/38-bandwidth.png)
+
+**Bandwidth In/Out vlan10-corp**
+
+![Bandwidth In/Out vlan10-corp](docs/evidence/39-bandwidth-inout.png)
 
 ### Traffic Flow (NetFlow v9)
 

@@ -43,7 +43,7 @@ bash scripts/verify-snmp.sh
 ## Limitations
 
 - VM clocks were not synchronized, so timestamps differ between screenshots.
-- `snmpset`, MIB browser, Wireshark, and outbound traffic graphs were not tested.
+- `snmpset`, MIB browser, and Wireshark were not tested.
 - This setup is for lab use. SHA-1 and SNMPv2c are not recommended for production.
 
 ## Evidence Gallery
@@ -147,6 +147,10 @@ bash scripts/verify-snmp.sh
 **vlan10-corp bits received**
 
 ![vlan10-corp bits received](docs/evidence/38-bandwidth.png)
+
+**vlan10-corp in/out bandwidth**
+
+![vlan10-corp in/out bandwidth](docs/evidence/39-bandwidth-inout.png)
 
 ### Traffic Flow (NetFlow v9)
 
